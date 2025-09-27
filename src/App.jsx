@@ -1,11 +1,20 @@
-import React from "react"
+import React, { useState } from "react"
+import Search from "./components/Search";
 const App=()=>{
+  const [searchTerm,setSearchTerm]=useState('');
   return (
-    <div>
-      <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
+    <main>
+    <div className="pattern">
+      <div className="wrapper">
+        <header>
+          <img src="../public/hero-img.png" alt=" Hero Banner"/>
+          <h1> Find <span className="text-gradient">Movie</span>You'll Enjoy without the Hassle</h1>
+        </header>
+        <Search searchTerm={searchTerm} serSearchTerm={setSearchTerm}/>
+
+      </div>
     </div>
+    </main>
   )
 }
 export default App;
